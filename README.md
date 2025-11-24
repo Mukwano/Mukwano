@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Mukwano/Afrowave-Community/main/afrowave-family.png" width="180" alt="Afrowave Logo"/>
+  <img src="https://avatars.githubusercontent.com/u/245948066?s=400&u=f22b9113a119e953ad529cd6f04c5e69110fcb4b&v=4" width="180" alt="Afrowave Logo"/>
   
 # 🌍 Afrowave Community  
 ### *Open technology for real people.*
